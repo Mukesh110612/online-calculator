@@ -1,0 +1,68 @@
+body{
+    margin: 20px;
+    border-radius: 0px;
+    justify-content: center;
+    align-content: center;
+    background-color:rgb(216, 216, 120);
+}
+#calculator{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(48, 45, 45);
+    border-radius:20px;
+    max-width: 430px;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+    margin: 480px;
+    margin-top: 20px;
+}
+#keys{
+    display: grid;
+    grid-template-columns: repeat(4,0.1fr);
+    gap: 25px;
+    padding: 15px;
+    padding-left: 18px;
+}
+button{
+    width: 80px;
+    height: 80px;
+    border-radius: 70px;
+    border: none;
+    background-color: gray;
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover{
+    background-color: lightgray;
+    color: black;
+}
+button:active{
+    background-color: rgb(231, 231, 231);  
+}
+#display{   
+    width: 600px;
+    height: 100px;
+    gap: 30px;
+    padding-left: 80px; 
+    font-size: 5rem;
+    text-align: left;
+    border: none;
+    background-color: rgb(79, 67, 67);
+    color: white;
+}
+.fjalla-one-regular {
+  font-family: "Fjalla One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.operator-btn{
+    background-color: hsl(35,100%,55%);
+}
+.operator-btn:hover{
+    background-color:hsl(35,100%,65%); 
+}
+.operator-btn:active{
+    background-color:hsl(35, 96%, 68%); 
+}

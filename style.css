@@ -1,0 +1,108 @@
+#center{
+    color: rgb(255, 255, 213);
+    padding-right: 250px;
+    
+}
+ul{
+    list-style-type: none;
+    background-color: hsl(0, 0%, 20%);
+    overflow: hidden;
+    padding: 0px;
+    margin: 0px;
+    position:relative;
+}
+li{
+    float: left;
+}
+li a{
+    display: block;
+    color: rgb(255, 255, 213);
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+a:hover{
+    background-color: rgb(255, 255, 213);
+    color: black;
+    
+}
+a:active{
+   background-color: rgb(228, 228, 197)
+}
+
+button{
+     position: absolute;
+    width: 500px;
+    height: 300px;
+    font-size: 30px;
+    border-radius: 15px;
+    border: none;
+    background-color:hsl(0, 0%, 20%);
+    color: rgb(239, 239, 0);
+    cursor: pointer;
+    top: 30%%;
+    left: 10%;
+    right: 50%;
+    font-style:inherit;
+    font-family: poppins;
+    padding: 80px 30px ;
+    margin: 5px;
+    font-size: 16px;
+    z-index: 1;
+    width: 28%;
+    box-shadow: 0 15px 25px rgpa(0,0,0,0.8);
+    color: #262626;
+    background:#edcb6e;
+    text-align: center;
+    transform: translate(50%,-30%);
+    text-transform: uppercase;
+}
+.fjalla-one-regular{
+    padding: 70px;
+    padding-left: 400px;
+}
+button:hover{
+    background-color: rgb(209, 197, 197);
+    color: rgb(36, 28, 28);
+}
+button:active{
+    color: blue;
+}
+.fjalla-one-regular {
+  font-family: "Fjalla One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+#bt{
+    color: rgb(65, 65, 62);
+    font-style: oblique;
+}
+#co{
+     list-style-type: none;
+    background-color: hsl(0, 0%, 20%);
+    overflow: hidden;
+    padding: 0px;
+    margin: 0px;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+#let{
+    padding-top: 10%;
+}
+p{
+    font-size:medium;
+}
+.effect:before{
+    content: '';
+    position: absolute;
+    top: 0%;
+    left 50%;
+    transform: translate(-50%);
+}
+body {
+  background: linear-gradient(120deg, #fceabb, #f8b500);
+  font-family: 'Poppins', sans-serif;
+}
